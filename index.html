@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Barbearia Siqueira</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0C0C0C; color: #EEEEEE;
+      line-height: 1.75; font-size: 16px;
+    }
+    header {
+      background: #1A1A1A;
+      border-bottom: 2px solid #E8D5A0;
+      padding: 28px 20px; text-align: center;
+    }
+    header h1 { color: #E8D5A0; font-size: 1.6rem; margin-bottom: 6px; }
+    header p  { color: #888; font-size: 0.88rem; }
+    main {
+      max-width: 780px; margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+    section { margin-bottom: 36px; }
+    h2 {
+      color: #E8D5A0; font-size: 1.1rem; font-weight: 700;
+      margin-bottom: 12px; padding-bottom: 6px;
+      border-bottom: 1px solid #2A2A2A;
+    }
+    p  { color: #CCCCCC; margin-bottom: 12px; }
+    ul { color: #CCCCCC; padding-left: 22px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    a  { color: #E8D5A0; }
+    .badge {
+      display: inline-block; background: #E8D5A0; color: #0C0C0C;
+      font-size: 0.75rem; font-weight: 700; padding: 2px 10px;
+      border-radius: 20px; margin-bottom: 16px;
+    }
+    .highlight {
+      background: #1A1A1A; border-left: 3px solid #E8D5A0;
+      padding: 14px 18px; border-radius: 6px; margin-bottom: 14px;
+      color: #CCCCCC; font-size: 0.94rem;
+    }
+    footer {
+      text-align: center; padding: 24px 20px;
+      color: #555; font-size: 0.82rem;
+      border-top: 1px solid #1E1E1E;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>✂️ Barbearia Siqueira</h1>
+  <p>Política de Privacidade</p>
+</header>
+
+<main>
+
+  <section>
+    <span class="badge">Última atualização: Julho de 2026</span>
+    <p>
+      Esta Política de Privacidade descreve como o aplicativo <strong>Barbearia Siqueira</strong>
+      (identificado no Google Play como <code>com.edcompany.tiagisiqueira</code>) coleta, usa,
+      armazena e protege as informações dos seus usuários. Ao utilizar o aplicativo, você
+      concorda com as práticas descritas abaixo.
+    </p>
+  </section>
+
+  <section>
+    <h2>1. Quem somos</h2>
+    <p>
+      O aplicativo <strong>Barbearia Siqueira</strong> é um sistema de agendamento de serviços
+      de barbearia desenvolvido para facilitar a marcação de horários entre clientes e
+      profissionais. O responsável pelo tratamento dos dados é o estabelecimento
+      <strong>Barbearia Siqueira</strong>, localizado em Igarapé-Açu, Pará, Brasil.
+    </p>
+  </section>
+
+  <section>
+    <h2>2. Dados que coletamos</h2>
+    <p>Coletamos apenas os dados necessários para o funcionamento do agendamento:</p>
+    <ul>
+      <li><strong>Nome completo</strong> — para identificação no agendamento</li>
+      <li><strong>Número de WhatsApp / telefone</strong> — para confirmações e lembretes</li>
+      <li><strong>E-mail</strong> — opcional, usado apenas para login alternativo</li>
+      <li><strong>Senha criptografada</strong> — armazenada em formato hash SHA-256; nunca em texto puro</li>
+      <li><strong>Histórico de agendamentos</strong> — data, horário, serviço, profissional e valor</li>
+      <li><strong>Token FCM (Firebase Cloud Messaging)</strong> — identificador anônimo do dispositivo, usado exclusivamente para envio de notificações push</li>
+    </ul>
+    <div class="highlight">
+      Não coletamos dados de localização, fotos pessoais, contatos do celular, microfone,
+      câmera, nem qualquer informação financeira (cartão de crédito, dados bancários, etc.).
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Como usamos seus dados</h2>
+    <ul>
+      <li>Realizar e confirmar agendamentos de serviços</li>
+      <li>Enviar lembretes automáticos via notificação push (1 hora antes do horário agendado)</li>
+      <li>Solicitar avaliação do serviço após o atendimento</li>
+      <li>Enviar avisos sobre alterações de horário via notificação push</li>
+      <li>Enviar mensagens de lembrete via WhatsApp (pelo número cadastrado no estabelecimento)</li>
+      <li>Permitir que você visualize e cancele seus próprios agendamentos</li>
+    </ul>
+    <p>Seus dados <strong>não são vendidos, alugados ou compartilhados</strong> com terceiros para fins comerciais.</p>
+  </section>
+
+  <section>
+    <h2>4. Armazenamento e segurança</h2>
+    <p>
+      Os dados são armazenados no <strong>Google Firebase Firestore</strong>, infraestrutura em
+      nuvem com certificação de segurança. O acesso é restrito ao sistema do estabelecimento e
+      protegido por regras de segurança configuradas no Firebase.
+    </p>
+    <ul>
+      <li>Senhas são armazenadas em hash SHA-256, sem possibilidade de reversão</li>
+      <li>Comunicações entre o app e o servidor usam HTTPS/TLS</li>
+      <li>Tokens FCM são armazenados de forma anônima, sem vínculo obrigatório a uma conta</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Notificações push</h2>
+    <p>
+      O aplicativo pode solicitar permissão para enviar notificações. Essa permissão é
+      <strong>opcional</strong> — o app funciona normalmente sem ela. Se concedida, você receberá:
+    </p>
+    <ul>
+      <li>⏰ Lembrete 1 hora antes do seu agendamento</li>
+      <li>⭐ Solicitação de avaliação após o atendimento</li>
+      <li>⚠️ Avisos de alteração de horário</li>
+      <li>📸 Novidades no Feed do aplicativo</li>
+    </ul>
+    <p>
+      Você pode revogar essa permissão a qualquer momento nas configurações do seu Android
+      (Configurações → Apps → Barbearia Siqueira → Notificações).
+    </p>
+  </section>
+
+  <section>
+    <h2>6. WhatsApp</h2>
+    <p>
+      O estabelecimento poderá enviar mensagens de lembrete e follow-up para o número de
+      WhatsApp que você cadastrou. Essas mensagens são enviadas pelo número oficial da barbearia
+      através de um sistema automatizado. Você pode solicitar a exclusão do seu número
+      entrando em contato conosco.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Seus direitos (LGPD)</h2>
+    <p>
+      Em conformidade com a <strong>Lei Geral de Proteção de Dados (Lei nº 13.709/2018)</strong>,
+      você tem direito a:
+    </p>
+    <ul>
+      <li><strong>Acesso:</strong> solicitar quais dados temos sobre você</li>
+      <li><strong>Correção:</strong> atualizar seus dados cadastrais diretamente no app (aba Perfil)</li>
+      <li><strong>Exclusão:</strong> solicitar a remoção de todos os seus dados do sistema</li>
+      <li><strong>Portabilidade:</strong> receber seus dados em formato estruturado</li>
+      <li><strong>Oposição:</strong> recusar o envio de mensagens de marketing</li>
+    </ul>
+    <p>Para exercer qualquer um desses direitos, entre em contato pelo WhatsApp do estabelecimento.</p>
+  </section>
+
+  <section>
+    <h2>8. Retenção de dados</h2>
+    <p>
+      Seus dados de agendamento são mantidos por até <strong>2 anos</strong> para fins de
+      histórico de atendimentos. Dados de conta (login) são mantidos enquanto a conta
+      estiver ativa. Após solicitação de exclusão, os dados são removidos em até 30 dias.
+    </p>
+  </section>
+
+  <section>
+    <h2>9. Uso por menores</h2>
+    <p>
+      O aplicativo não é direcionado a menores de 13 anos e não coleta intencionalmente
+      dados de crianças. Se identificarmos que coletamos dados de um menor sem consentimento
+      dos responsáveis, os dados serão excluídos imediatamente.
+    </p>
+  </section>
+
+  <section>
+    <h2>10. Alterações nesta política</h2>
+    <p>
+      Podemos atualizar esta Política de Privacidade periodicamente. A data de última
+      atualização é exibida no topo desta página. Alterações significativas serão comunicadas
+      via notificação no app.
+    </p>
+  </section>
+
+  <section>
+    <h2>11. Contato</h2>
+    <p>Em caso de dúvidas, solicitações ou reclamações relacionadas à privacidade dos seus dados:</p>
+    <div class="highlight">
+      <strong>Barbearia Siqueira</strong><br>
+      Igarapé-Açu, Pará — Brasil<br>
+      WhatsApp: <a href="https://wa.me/559198238584" target="_blank">(91) 9 8238-5840</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Barbearia Siqueira. Todos os direitos reservados.<br>
+  Aplicativo: <code>com.edcompany.tiagisiqueira</code>
+</footer>
+
+</body>
+</html>
